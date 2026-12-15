@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 import SiteButton from "@/components/SiteButton";
 
@@ -17,8 +16,6 @@ export default function LgpdPage() {
         <h1>Lei Geral de Proteção de Dados Pessoais (LGPD)</h1>
         <p className="page-intro">A proteção de dados pessoais é importante para a confiança no serviço público. Nas atividades de metrologia e fiscalização, o tratamento de informações deve observar a legislação aplicável e as finalidades institucionais legítimas.</p>
       </header>
-
-      <SiteMessage severity="warn" text="Antes da publicação, confirme com a área responsável se os dados da pessoa encarregada, o telefone, o procedimento de atendimento e as orientações sobre o Fala.BR continuam vigentes. Esta página reproduz e reorganiza as informações do conteúdo de referência fornecido; não constitui validação jurídica ou institucional dessas informações." />
 
       <section className="lgpd-section" aria-labelledby="lgpd-comissao">
         <div className="lgpd-section-heading">

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteDivider from "@/components/SiteDivider";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 import SiteButton from "@/components/SiteButton";
 
@@ -41,11 +40,6 @@ export default function HistoriaPage() {
           apresentados na história institucional do IPEM-PE.
         </p>
       </header>
-
-      <SiteMessage
-        severity="info"
-        text="O conteúdo histórico foi organizado a partir do texto da página atual do IPEM-PE fornecido para esta implementação. Datas, referências históricas e vínculos institucionais devem ser validados pela equipe responsável antes da publicação definitiva."
-      />
 
       <section className="history-section" aria-labelledby="colonial-title">
         <div className="history-section-heading">

@@ -15,7 +15,7 @@ export default function FormularioDenunciaPage() {
     <p className="page-intro">Use os canais oficiais de ouvidoria para comunicar suspeitas de irregularidades ou solicitar atendimento. Este portal não recebe nem protocola denúncias diretamente.</p>
     <SiteDivider />
     <div className="resource-card-grid">
-      <SiteCard title="Ouve.PE — Ouvidoria do IPEM-PE" subtitle="Canal estadual de manifestações" elevation="low">
+      <SiteCard className="complaint-channel-card" title="Ouve.PE — Ouvidoria do IPEM-PE" subtitle="Canal estadual de manifestações" elevation="low">
         <p>Registre uma manifestação e acompanhe as orientações do sistema estadual de ouvidoria.</p>
         <SiteButton label="Acessar Ouve.PE" href="https://ouve.pe.gov.br/modalidades/2/tipos_atendimentos?orgao=38" icon="external-link" />
       </SiteCard>

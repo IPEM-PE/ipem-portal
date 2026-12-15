@@ -22,6 +22,13 @@ export default function SiteFooter() {
         <Link href="/contato">Contato</Link>
       </div>
     </div>
-    <div className="footer-bottom"><div className="container">© 2026 – Instituto de Pesos e Medidas do Estado de Pernambuco (IPEM/PE). Dados de contato reproduzidos da página inicial fornecida; validar antes da publicação.</div></div>
+    <div className="footer-bottom"><div className="container">© 2026 – Instituto de Pesos e Medidas do Estado de Pernambuco (IPEM/PE). Desenvolvido pelo CPD.</div></div>
+    <div className="footer-partner-logos" aria-label="Logotipos institucionais">
+      <div className="container footer-partner-logos-inner">
+        <img src="/images/logo-inmetro.png" alt="Inmetro" />
+        <img src="/images/logo-ipem-azul.png" alt="IPEM Pernambuco" />
+        <img src="/images/logo-governo-pe.png" alt="Governo de Pernambuco" />
+      </div>
+    </div>
   </footer>;
 }

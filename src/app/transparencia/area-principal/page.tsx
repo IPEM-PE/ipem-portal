@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteDivider from "@/components/SiteDivider";
-import SiteMessage from "@/components/SiteMessage";
 
 export const metadata: Metadata = {
   title: "Área Principal da Transparência | IPEM-PE",
@@ -57,7 +56,6 @@ export default function AreaPrincipalTransparenciaPage() {
     <p className="eyebrow">Acesso à informação</p>
     <h1>Área Principal da Transparência</h1>
     <p className="page-intro">Reúna aqui informações institucionais, legislação, canais de atendimento e atalhos para dados públicos do Estado de Pernambuco relacionados ao IPEM-PE.</p>
-    <SiteMessage severity="info" text="Página reconstruída a partir do HTML fornecido. Antes de publicar, a área responsável deve confirmar a vigência das normas, a estrutura administrativa, os dados de contato, as declarações sobre vínculos e conselhos, e a disponibilidade dos documentos e links." />
 
     <section className="transparency-section" aria-labelledby="identidade"><h2 id="identidade">Identidade institucional</h2>
       <p>O conteúdo de referência descreve o IPEM-PE como autarquia estadual com personalidade jurídica própria de direito público, criada pela Lei nº 6.141, de 23/09/1968, com autonomia administrativa e financeira, vinculada tecnicamente ao Inmetro e, administrativamente, à Secretaria de Justiça e Direitos Humanos e Prevenção à Violência, conforme a Lei nº 18.139, de 18 de janeiro de 2023.</p>

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 
 export const metadata: Metadata = {
@@ -90,8 +89,6 @@ export default function LicitacaoPage() {
           </a>
         </SiteCard>
       </section>
-
-      <SiteMessage severity="info" text="Os títulos, descrições e links foram organizados a partir do HTML de referência fornecido. Confirme com a área responsável a atualização dos avisos, a vigência dos documentos e o funcionamento dos sistemas e links antes da publicação. O portal oficial pode conter informações mais recentes." />
     </main>
   );
 }

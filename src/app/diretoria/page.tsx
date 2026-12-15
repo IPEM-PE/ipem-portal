@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteDivider from "@/components/SiteDivider";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 import SiteButton from "@/components/SiteButton";
 
@@ -57,11 +56,6 @@ export default function QuemEQuemPage() {
           Instituto de Pesos e Medidas de Pernambuco.
         </p>
       </header>
-
-      <SiteMessage
-        severity="info"
-        text="Os nomes, cargos, e-mails e telefones abaixo foram transcritos do conteúdo fornecido da página institucional atual. Confirme com a área responsável se os dados e as designações permanecem atualizados antes de publicar esta página."
-      />
 
       <section className="directory-grid" aria-label="Diretório de gestão e contatos">
         {leaders.map((person, index) => (

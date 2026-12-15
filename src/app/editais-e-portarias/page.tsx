@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteTag from "@/components/SiteTag";
-import SiteMessage from "@/components/SiteMessage";
 
 export const metadata: Metadata = {
   title: "Editais e Portarias | IPEM-PE",
@@ -61,7 +60,6 @@ export default function EditaisEPortariasPage() {
         <h1>Editais e Portarias</h1>
         <p className="page-intro">Consulte os editais, portarias, cronogramas e demais documentos disponibilizados pelo Instituto de Pesos e Medidas de Pernambuco (IPEM-PE), organizados por ano conforme a página institucional de referência.</p>
       </header>
-      <SiteMessage severity="info" text="Os títulos e endereços foram transcritos do HTML fornecido. Alguns nomes dos documentos e números de portaria podem não coincidir com o nome do arquivo vinculado; confirme os metadados e teste todos os links com a área responsável antes de publicar." />
       {groups.map((group) => (
         <section className="legal-documents-section" key={group.year} aria-labelledby={`documents-${group.year.replace(/\s+/g, "-").toLowerCase()}`}>
           <div className="legal-documents-section-heading">

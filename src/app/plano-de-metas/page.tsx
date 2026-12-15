@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteTag from "@/components/SiteTag";
-import SiteMessage from "@/components/SiteMessage";
 
 export const metadata: Metadata = {
   title: "Plano de Metas | IPEM-PE",
@@ -56,11 +55,6 @@ export default function PlanoDeMetasPage() {
           Consulte os documentos de Plano de Metas disponibilizados pelo Instituto de Pesos e Medidas de Pernambuco (IPEM-PE). Os arquivos abaixo foram organizados a partir dos links presentes na página institucional de referência.
         </p>
       </header>
-
-      <SiteMessage
-        severity="info"
-        text="A relação reproduz os documentos e períodos listados no conteúdo de referência fornecido. A página de origem não apresenta um documento de 2026; confirme com a área responsável se há planos mais recentes e se os links continuam ativos antes da publicação."
-      />
 
       <section className="goals-section" aria-labelledby="goals-list-title">
         <div className="goals-section-heading">
