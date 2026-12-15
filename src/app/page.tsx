@@ -50,6 +50,5 @@ export default function HomePage() {
       <div><p className="eyebrow">Acesso à informação</p><h2>Transparência e prestação de contas</h2><p>Acesse informações sobre despesas, licitações, contratos, convênios e outros documentos públicos do Instituto.</p></div>
       <SiteButton label="Acessar transparência" href="/transparencia" icon="external-link" />
     </section>
-    <section className="container official-banner" aria-label="Assinatura institucional"><img src="https://www.ipem.pe.gov.br/wp-content/uploads/2026/07/Assinatura-Período-Eleitoral.png" alt="Assinatura institucional exibida no portal atual" loading="lazy" /></section>
   </main>;
 }

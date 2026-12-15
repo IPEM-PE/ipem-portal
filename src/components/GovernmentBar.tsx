@@ -56,7 +56,7 @@ export default function GovernmentBar() {
 
   return (
     <div onClickCapture={handleAccessibilityClick}>
-      <GovBar showCookies cookiesAction={() => setCookiesDialogVisible(true)} />
+      <GovBar ui={{ logoContainer: { className: "govbar-logo-custom" } }} showCookies cookiesAction={() => setCookiesDialogVisible(true)} />
       <Dialog
         visible={cookiesDialogVisible}
         header="Cookies e privacidade"

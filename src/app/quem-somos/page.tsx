@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteDivider from "@/components/SiteDivider";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 import SiteButton from "@/components/SiteButton";
 
@@ -37,11 +36,6 @@ export default function QuemSomosPage() {
         <h1>Quem Somos</h1>
         <p className="page-intro">Conheça o Instituto de Pesos e Medidas do Estado de Pernambuco.</p>
       </header>
-
-      <SiteMessage
-        severity="info"
-        text="Conteúdo estruturado a partir do HTML institucional fornecido. Antes da publicação, confirme com a área responsável a legislação citada, o vínculo administrativo atual, as competências legais e os textos de missão e visão."
-      />
 
       <section className="about-overview" aria-labelledby="perfil-title">
         <SiteCard title="Perfil institucional" elevation="medium">
@@ -103,10 +97,6 @@ export default function QuemSomosPage() {
             </p>
           </SiteCard>
         </div>
-        <SiteMessage
-          severity="warn"
-          text="A descrição de competências é uma transcrição organizada do material recebido, não um parecer jurídico. A redação final deve ser confrontada com a legislação e os atos de delegação vigentes."
-        />
       </section>
 
       <SiteDivider />

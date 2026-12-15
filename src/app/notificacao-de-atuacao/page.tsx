@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteTag from "@/components/SiteTag";
-import SiteMessage from "@/components/SiteMessage";
 
 export const metadata: Metadata = {
   title: "Editais de Notificação de Autuação | IPEM-PE",
@@ -64,10 +63,6 @@ export default function NotificacaoDeAtuacaoPage() {
           Consulte os editais de notificação de autuação disponibilizados pelo Instituto de Pesos e Medidas de Pernambuco (IPEM-PE), organizados por ano.
         </p>
       </header>
-      <SiteMessage
-        severity="info"
-        text="Os cinco títulos e endereços foram transcritos do HTML de referência. Os links originais usam HTTP; confirme sua disponibilidade, segurança e correspondência com cada edital antes de publicar."
-      />
       {groups.map((group) => (
         <section className="legal-documents-section" key={group.year} aria-labelledby={`notificacoes-${group.year}`}>
           <div className="legal-documents-section-heading">

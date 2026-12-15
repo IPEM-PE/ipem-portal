@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 import SiteButton from "@/components/SiteButton";
 
@@ -19,8 +18,6 @@ export default function LegislacaoPage() {
         <p className="page-intro">Leis, portarias e regulamentos relacionados à metrologia legal e à avaliação da conformidade.</p>
         <p>O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) disponibiliza instrumentos legais e regulamentos que fundamentam diferentes atividades de metrologia e avaliação da conformidade. Consulte sempre as fontes oficiais para verificar o texto integral e a situação atual de cada norma.</p>
       </header>
-
-      <SiteMessage severity="info" text="Os links desta página direcionam a fontes oficiais. A relação abaixo é uma seleção inicial, não uma compilação exaustiva de toda a legislação aplicável. Verifique alterações, revogações e normas específicas antes de usar uma referência em processo administrativo ou orientação técnica." />
 
       <section className="legislation-section" aria-labelledby="legislation-federal">
         <div className="legislation-section-heading">

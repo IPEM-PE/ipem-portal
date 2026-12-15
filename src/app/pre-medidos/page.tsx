@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteDivider from "@/components/SiteDivider";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 import SiteButton from "@/components/SiteButton";
 
@@ -19,8 +18,6 @@ export default function PreMedidosPage() {
         <p className="page-intro">Fiscalização, transparência e participação do cidadão</p>
         <p>Produtos pré-medidos são aqueles embalados sem a presença do consumidor no momento da medição. Nesses casos, as informações indicadas na embalagem são importantes para que o consumidor possa avaliar a quantidade do produto adquirido.</p>
       </header>
-
-      <SiteMessage severity="warn" text="Página estruturada com base no HTML fornecido. Antes da publicação, valide com a área responsável as orientações sobre fiscalização, os canais de denúncia e os dados de atendimento apresentados." />
 
       <section className="prem-section" aria-labelledby="prem-fiscalizacao">
         <div className="prem-section-heading">

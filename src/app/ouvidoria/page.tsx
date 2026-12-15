@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import SiteMessage from "@/components/SiteMessage";
 
 export const metadata: Metadata = {
   title: "Ouvidoria | IPEM-PE",
@@ -84,8 +83,6 @@ export default function OuvidoriaPage() {
           {reports.map((report) => <tr key={report.year}><th scope="row">{report.year}</th><td><ReportLink item={report.management} /></td><td><ReportLink item={report.satisfaction} /></td><td><ReportLink item={report.pai} /></td></tr>)}
         </tbody></table></div>
       </section>
-
-      <SiteMessage severity="warn" text="Esta página foi organizada a partir do HTML institucional fornecido. Antes da publicação, valide com a Ouvidoria o nome do responsável, telefones, e-mail, plataformas, procedimento de atendimento presencial, classificação dos relatórios e disponibilidade dos PDFs. A página não recebe nem protocola manifestações diretamente." />
     </main>
   );
 }

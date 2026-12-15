@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteDivider from "@/components/SiteDivider";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 import SiteButton from "@/components/SiteButton";
 
@@ -19,8 +18,6 @@ export default function CmlPage() {
         <p className="page-intro">Coordenadoria de Metrologia Legal</p>
         <p>A Metrologia Legal reúne regras e procedimentos aplicáveis às unidades, aos métodos e aos instrumentos de medição, com o objetivo de contribuir para medições confiáveis e para relações de consumo justas.</p>
       </header>
-
-      <SiteMessage severity="warn" text="Conteúdo organizado a partir do texto da página CML fornecido para a homologação. A descrição das competências e dos serviços deve ser validada pela área responsável antes da publicação institucional." />
 
       <section className="cml-purpose" aria-labelledby="cml-objetivos">
         <div className="cml-section-heading">

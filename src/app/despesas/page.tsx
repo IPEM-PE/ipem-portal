@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 
 export const metadata: Metadata = {
@@ -49,8 +48,6 @@ export default function DespesasPage() {
           <a className="expenses-link" href="https://transparencia.pe.gov.br/despesas/menu-despesas/" target="_blank" rel="noopener noreferrer">Acessar despesas no Portal da Transparência <span aria-hidden="true">↗</span></a>
         </SiteCard>
       </section>
-
-      <SiteMessage severity="info" text="A página de referência lista relatórios de janeiro a julho de 2026. A ausência de outros meses nesta página não significa que não existam documentos mais recentes. Verifique a atualização dos demonstrativos, a acessibilidade dos PDFs e o funcionamento do portal antes da publicação." />
     </main>
   );
 }

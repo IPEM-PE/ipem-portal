@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import SiteCard from "@/components/SiteCard";
 import SiteDivider from "@/components/SiteDivider";
-import SiteMessage from "@/components/SiteMessage";
 import SiteTag from "@/components/SiteTag";
 import SiteButton from "@/components/SiteButton";
 
@@ -19,8 +18,6 @@ export default function CqiPage() {
         <p className="page-intro">Qualidade Industrial: segurança e conformidade</p>
         <p>Enquanto a Metrologia Legal se concentra nas medições e nos instrumentos utilizados, a área de Qualidade Industrial apresentada no conteúdo de referência trata da conformidade de produtos com requisitos técnicos aplicáveis, com foco na segurança e na proteção do consumidor.</p>
       </header>
-
-      <SiteMessage severity="warn" text="Página montada com base no HTML fornecido. Antes da publicação, a Coordenadoria responsável deve validar a nomenclatura oficial da CQI, suas competências atuais, a quantidade de famílias de produtos citada, os requisitos de etiquetagem têxtil e as informações sobre inspeção de veículos de produtos perigosos e CIPP." />
 
       <section className="cqi-section" aria-labelledby="cqi-atuacao">
         <div className="cqi-section-heading">
